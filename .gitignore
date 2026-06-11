@@ -1,0 +1,20 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+
+# Backend
+Backend/node_modules/
+
+# Environment files
+.env
+.env.*
+Frontend/.env
+Backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
